@@ -1,0 +1,22 @@
+# graphify scan scope. Composes after .gitignore (which is read first); this
+# file can only exclude further, never re-include a path .gitignore dropped.
+
+# Generated graph artifacts.
+graphify-out/
+
+# Images cost one vision LLM call each and are UI chrome, not architecture.
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.webp
+*.ico
+
+# Build output, dependency trees and virtualenvs.
+dist/
+build/
+.next/
+coverage/
+.venv/
+venv/

@@ -3,3 +3,13 @@ _build/
 __pycache__/
 *.pyc
 *.zip
+
+# graphify knowledge graph. Generated artifacts are not committed, but the
+# semantic extraction cache IS: it is the expensive LLM output, and committing
+# it lets a teammate rebuild the whole graph with no API key. Listing
+# graphify-out/* rather than graphify-out/ is required — git will not descend
+# into an ignored directory, which would make the !negations unreachable.
+graphify-out/*
+!graphify-out/cache/
+graphify-out/cache/*
+!graphify-out/cache/semantic/
